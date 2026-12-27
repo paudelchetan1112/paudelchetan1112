@@ -2,7 +2,7 @@
 
 # Hi, I'm Chetan Paudel 👋
 
-### Backend Developer | System Design Enthusiast
+### Backend Engineer (Golang) | System Design Enthusiast
 
 **Building scalable, reliable, and maintainable software systems.**
 
@@ -19,7 +19,7 @@
 
 I'm a B.Sc. CSIT student at Banke Bageshwari Campus, affiliated with Tribhuvan University, Nepal.
 
-I'm passionate about **Backend Engineering and System Design**, and I build web applications and backend services with **Go** and **Node.js**. I enjoy understanding how complete systems work, from database design and APIs to file storage, deployment and reliability.
+I'm a **Backend Engineer** whose primary language is **Golang**, with **Node.js and Express** as secondary tools. I'm passionate about system design and enjoy understanding how complete systems work, from database design and APIs to file storage, deployment and reliability.
 
 ---
 
@@ -68,18 +68,18 @@ I favor the simplest architecture that meets the requirements, mainly modular mo
 
 ## Core Technical Stack
 
-### Programming Languages
+### Primary
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Golang-00ADD8?style=flat-square&logo=go&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
 
-### Backend Development
+### Secondary
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 ### Frontend Development
 
@@ -109,7 +109,7 @@ My current focus is on strengthening my engineering foundations and becoming a b
 | Area | Focus |
 |---|---|
 | Go | Backend services, interfaces, concurrency, error handling |
-| Node.js | Express, API architecture, asynchronous processing |
+| Node.js (secondary) | Express, API architecture, asynchronous processing |
 | System Design | Modular monolith, scalability, reliability |
 | Databases | PostgreSQL, MySQL, MongoDB, Redis |
 | Computer Science | C++, DSA, problem solving |
